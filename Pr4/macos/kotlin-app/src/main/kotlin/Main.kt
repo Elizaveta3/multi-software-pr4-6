@@ -18,7 +18,6 @@ import androidx.compose.ui.window.application
 import androidx.compose.ui.window.rememberWindowState
 import kotlin.math.*
 
-// ===================== Task 1: Business Logic =====================
 
 fun determineJ(hours: Double): Double {
     return if (hours > 3000 && hours < 5000) 1.4
@@ -45,7 +44,7 @@ fun getThermalStability(current: Double, time: Double): Double {
     return (result * 10).roundToLong() / 10.0
 }
 
-// ===================== Task 2: Business Logic =====================
+
 
 fun getXs(u: Double, s: Double): Double {
     val result = u.pow(2) / s
@@ -66,7 +65,7 @@ fun getInitialCurrentValues(ucn: Double, totalResistance: Double): Double {
     return (result * 10).roundToLong() / 10.0
 }
 
-// ===================== Task 3: Business Logic =====================
+
 
 fun getReactance(ukMax: Double): Double {
     val result = (ukMax * 115.0.pow(2)) / (100 * 6.3)
